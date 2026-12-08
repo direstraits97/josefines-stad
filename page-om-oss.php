@@ -1,7 +1,5 @@
 <?php get_header(); ?>
 <main>
-  
-
       <h1 id="mobiletitle">Josefine's Städ AB</h1>
       <section class="about">
         <h2>Om företaget</h2>
@@ -21,26 +19,28 @@
       </section>
       <section class="about">
         <h2>Våra anställda</h2>
+        <?php query_posts("category_name=anstallda&posts_per_page=-1"); 
+        if (have_posts()) {
+          while (have_posts()) {
+          the_post();
+          ?> 
         <article>
           <div class="picturecontainer">
-            <picture>
-              <source srcset="/media/vd.avif" type="image/avif">
-              <img src="/media/vd.jpg" alt="Ägaren som städar.">
-            </picture>
+              <?php
+              if(has_post_thumbnail()) {
+                the_post_thumbnail("large");
+              }
+              ?>
           </div>
           <div class="aboutheadingandp">
-            <h3>Josefine Backlund - Verkställande direktör och ägare</h3>
-            <p>
-              Bakom Josefine's Städ AB står Josefine, som med drivkraft,
-              engagemang och en passion för service grundade företaget med en
-              vision om att erbjuda personlig städservice av hög kvalitet. Med
-              kunden i fokus och noggrannhet i varje detalj vill hon skapa rena,
-              trivsamma miljöer och bygga långvariga kundrelationer. För
-              Josefine handlar städning inte bara om rena ytor – utan också om
-              trygghet, kvalitet och omtanke.
-            </p>
+            <h3><?php the_title(); ?></h3>
+            <?php the_content(); ?>
           </div>
         </article>
+        <?php
+          }
+        }
+        ?>
       </section>
       <section>
         <h2>Kontakta oss</h2>

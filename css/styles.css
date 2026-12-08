@@ -111,8 +111,6 @@ h2 {
   position: fixed;
   width: 100vw;
   height: 100vh;
-  /*background-image: url("/media/lilac.png");
-  background-image: url("/media/lilac.avif");*/
   top: 0px;
   left: 0px;
   z-index: -5;
@@ -169,6 +167,11 @@ h2 {
   margin-left: auto;
   margin-right: auto;
 }
+#fallback p {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
 #offeredservices {
   border: 2px solid rgb(187, 187, 187);
   padding: 2%;
@@ -177,6 +180,21 @@ h2 {
   margin-left: auto;
   margin-right: auto;
   margin-bottom: 70px;
+  margin-top: 50px;
+}
+#fallback {
+  border: 2px solid rgb(187, 187, 187);
+  padding: 2%;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 70px;
+  margin-top: 50px;
+}
+#fallback a {
+  display: flex;
+  align-items: center;
 }
 #offeredservices h3 {
   text-align: left;
@@ -343,6 +361,9 @@ footer p {
   #ai article p {
     width: 80%;
   }
+  #fallback p {
+    width: 80%;
+  }
 }
 
 @media (max-width: 600px) {
@@ -415,6 +436,9 @@ footer p {
     padding-left: 20px;
   }
   #ai article p {
+    width: 90%;
+  }
+  #fallback p {
     width: 90%;
   }
 }
