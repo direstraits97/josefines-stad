@@ -79,6 +79,7 @@ article {
   width: 70%;
   margin-left: auto;
   margin-right: auto;
+  font-weight: lighter;
 }
 .picturecontainer {
   display: flex;
@@ -110,8 +111,8 @@ h2 {
   position: fixed;
   width: 100vw;
   height: 100vh;
-  background-image: url("<?php echo get_template_directory_uri() ?>/media/lilac.png");
-  background-image: url("<?php echo get_template_directory_uri() ?>/media/lilac.avif");
+  /*background-image: url("/media/lilac.png");
+  background-image: url("/media/lilac.avif");*/
   top: 0px;
   left: 0px;
   z-index: -5;
@@ -280,22 +281,25 @@ footer p {
     transition: right 300ms ease-out;
     width: 100%;
     border-radius: 0;
+    height: 100vh;
   }
   #navmain ul {
-    height: 100vh;
-    width: 100vw;
     flex-direction: column;
     align-items: flex-end;
     margin: 0;
     padding: 0;
+    line-height: 13rem;
   }
   #navmain ul a {
-    margin-right: 3rem;
+    margin-right: 1.5rem;
     font-size: 2rem;
   }
   .hamburger {
     display: block;
-    margin-right: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 90px;
   }
   #menuopen {
     display: block;
