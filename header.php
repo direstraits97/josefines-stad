@@ -34,6 +34,6 @@
         <button id="menuclose" aria-label="Stäng meny" class="hamburger">
               <img src="<?php echo get_template_directory_uri(); ?>/media/close.svg" alt="">
             </button>
-        <?php wp_nav_menu(["theme_locations" => "main-menu"]); ?>
+        <?php wp_nav_menu(["theme_location" => "main-menu"]); ?>
       </nav>
     </header>

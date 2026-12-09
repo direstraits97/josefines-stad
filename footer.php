@@ -1,8 +1,9 @@
 <footer>
       <div>
         <h2>Viktig information om webbplatsen</h2>
-        <p><a href="integrity.html">Integritetspolicy</a></p>
-        <p><a href="ai.html">AI som hjälpmedel</a></p>
+        <nav id="navsecondary">
+          <?php wp_nav_menu(["theme_location" => "secondary-menu"]); ?>
+        </nav>
       </div>
       <div>
         <h2>Kontakta oss:</h2>
