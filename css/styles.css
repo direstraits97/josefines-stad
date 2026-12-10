@@ -111,6 +111,17 @@ article {
   width: 100%;
   height: auto;
 }
+.picturecontainers {
+  padding: 1%;
+  display: flex;
+  justify-content: center;
+}
+.picturecontainers img {
+  border-radius: 5px;
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+}
 h3 {
   text-align: center;
 }
@@ -202,6 +213,20 @@ h2 {
   margin-bottom: 70px;
   margin-top: 50px;
 }
+#pagecontentwithsidebar {
+  width: 70%;
+  border: 2px solid rgb(187, 187, 187);
+  padding: 2%;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+#pagecontentwithsidebar p {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
 #fallback a {
   display: flex;
   align-items: center;
@@ -209,19 +234,12 @@ h2 {
 #offeredservices h3 {
   text-align: left;
 }
-form {
-  display: flex;
-  flex-direction: column;
-  padding: 2%;
-  width: 80%;
-  margin-left: auto;
-  margin-right: auto;
-}
 #form {
   border: 2px solid rgb(187, 187, 187);
   border-radius: 5px;
   background-color: rgba(128, 128, 128, 0.63);
   margin-bottom: 70px;
+  padding: 2%;
 }
 textarea {
   height: 60px;
@@ -295,6 +313,23 @@ footer p {
   width: 70%;
   margin-left: auto;
   margin-right: auto;
+}
+#sidebarlayout {
+  display: flex;
+  width: 80% !important;
+  gap: 20px;
+}
+#sidebar {
+  width: 30%;
+  border: 2px solid rgb(187, 187, 187);
+  border-radius: 5px;
+  background-color: rgba(80, 80, 80, 0.63);
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+#sidebar article {
+  margin: 40px;
+  text-align: center;
 }
 
 @media (max-width: 1024px) {
@@ -374,6 +409,21 @@ footer p {
   #fallback p {
     width: 80%;
   }
+  #sidebarlayout {
+    flex-direction: column;
+  }
+  #sidebar {
+    width: 100%;
+    margin-top: 0;
+  }
+  #pagecontentwithsidebar {
+    width: 100%;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+  #pagecontentwithsidebar p {
+    width: 80%;
+  }
 }
 
 @media (max-width: 600px) {
@@ -450,5 +500,11 @@ footer p {
   }
   #fallback p {
     width: 90%;
+  }
+  #pagecontentwithsidebar p {
+    width: 90%;
+  }
+  #sidebarlayout {
+    width: 95% !important;
   }
 }

@@ -17,7 +17,7 @@
           <h2><?php the_title(); ?></h2>
           <?php the_content(); ?>
           <p><b>Publicerad: <?php echo get_the_date(); ?></b></p>
-          <p><a href="<?php echo home_url(); ?>"><img src="<?php echo get_template_directory_uri() ?>/media/back.svg" alt="">Tillbaka till startsidan</a></p>
+          <p><a href="<?php echo wp_get_referer(); ?>"><img src="<?php echo get_template_directory_uri() ?>/media/back.svg" alt="">Tillbaka</a></p>
         <?php 
           }
           }

@@ -45,35 +45,9 @@
       <section>
         <h2>Kontakta oss</h2>
         <div id="form">
-          <form>
-            <p>
-              Vill du ha en offert med rådgivning från oss? Eller vill du kanske
-              bli en medarbetare? Fyll i kontaktformuläret så återkommer vi med
-              svar inom tre arbetsdagar.
-            </p>
-            <label for="fullname">Namn:</label>
-            <input type="text" id="fullname" name="fullname">
-            <br>
-            <label for="contactinfo1">E-post:</label>
-            <input type="email" id="contactinfo1" name="contactinfo1">
-            <br>
-            <label for="contactinfo2">Telefon:</label>
-            <input type="tel" id="contactinfo2" name="contactinfo2">
-            <br>
-            <label for="subject">Ärendetyp:</label>
-            <select id="subject" name="subject">
-              <option value="application">Jobbansökan</option>
-              <option value="suggestion">
-                Offert på flyttstäd/företagsstäd
-              </option>
-              <option value="other">Övrigt</option>
-            </select>
-            <br>
-            <label for="message">Meddelande:</label>
-            <textarea id="message" name="message"></textarea>
-            <br>
-            <input type="submit" value="Skicka" class="primarybutton">
-          </form>
+          <?php
+          echo do_shortcode('[forminator_form id="110"]');
+          ?>
         </div>
       </section>
     </main>

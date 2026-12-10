@@ -5,7 +5,7 @@
         <h2>Nyheter</h2>
 
 <?php 
-query_posts("category_name=nyheter&posts_per_page=2");
+query_posts("category_name=nyheter&posts_per_page=-1");
 if(have_posts()) {
   while(have_posts()) {
     the_post();
