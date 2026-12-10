@@ -1,6 +1,6 @@
 <?php
 /*
-Template Name: Standard-undersida
+Template Name: Undersida med bild
 */
 ?>
 
@@ -14,6 +14,13 @@ Template Name: Standard-undersida
           the_post();
           ?>
           <h2><?php the_title(); ?></h2>
+          <div class="picturecontainer">
+              <?php
+              if(has_post_thumbnail()) {
+                the_post_thumbnail();
+              }
+              ?>
+          </div>
           <?php the_content(); ?>
         <?php 
           }

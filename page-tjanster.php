@@ -25,7 +25,7 @@
       </section>
       <section id="offeredservices">
         <h2>Våra städtjänster</h2>
-        <?php query_posts("category_name=tjanster&posts_per_page=-1"); 
+        <?php query_posts("category_name=tjanster&posts_per_page=-1"); /* Hämtar poster om tjänster från företaget. */
           if (have_posts()) {
           while (have_posts()) {
           the_post();

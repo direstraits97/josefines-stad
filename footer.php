@@ -2,7 +2,7 @@
       <div>
         <h2>Viktig information om webbplatsen</h2>
         <nav id="navsecondary">
-          <?php wp_nav_menu(["theme_location" => "secondary-menu"]); ?>
+          <?php wp_nav_menu(["theme_location" => "secondary-menu"]); ?> /* Hämtar sidfotsmeny */
         </nav>
       </div>
       <div>
@@ -14,21 +14,15 @@
         <p>
           Epost:
           <a href="mailto:#">josefinesstad@gmail.com</a>
-          <?php if ( is_active_sidebar( 'sidfot-widget' ) ) : ?>
+        </p>
+          <?php if ( is_active_sidebar( 'sidfot-widget' ) ) : ?> /* Kollar om widget är aktiv */
     <aside>
-        <?php dynamic_sidebar( 'sidfot-widget' ); ?>
+        <?php dynamic_sidebar( 'sidfot-widget' ); ?> /* Plats för widget */
     </aside>
 <?php endif; ?>
-        </p>
       </div>
     </footer>
     <script src="<?php echo get_template_directory_uri(); ?>/js/main.js" defer></script>
-    <style>
-      #background {
-        background-image: url("<?php echo get_template_directory_uri(); ?>/media/lilac.png");
-        background-image: url("<?php echo get_template_directory_uri(); ?>/media/lilac.avif");
-      }
-    </style>
     <div id="background"></div>
     <?php wp_footer(); ?>
   </body>
