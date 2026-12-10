@@ -13,11 +13,11 @@ Template Name: Undersida med nyheter-sidebar
           ?>
 
       <h1 id="mobiletitle">Josefine's Städ AB</h1>
-      <section id="pagecontentwithsidebar"> /* Det som själva sidan har som innehåll. */
+      <section id="pagecontentwithsidebar"> <!-- Det som själva sidan har som innehåll. -->
         <h2><?php the_title(); ?></h2>
         <?php the_content(); ?>
       </section>
-      <section id="sidebar"> /* Sidebar som hämtar nyheter. */
+      <section id="sidebar"> <!-- Sidebar som hämtar nyheter. -->
         <h2>Nyheter</h2>
         <?php
         $news = new WP_Query([ /* Efterfrågar en ny query (tre senaste nyheter) i en pågående loop. */

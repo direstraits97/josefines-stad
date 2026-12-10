@@ -17,10 +17,10 @@ if(have_posts()) {
               }
               ?>
           </div>
-          <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3> /* Länkar till ensamstående undersida för hela nyheten. */
-          <?php the_excerpt(); ?> /* Sammanfattning om nyhet. */
-          <p>Publicerad: <?php echo get_the_date(); ?></p> /* Datum för publicering. */
-          <a href="<?php the_permalink(); ?>">Läs mer</a>
+          <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3> <!-- Länkar till ensamstående undersida för hela nyheten. -->
+          <?php the_excerpt(); ?> <!--Sammanfattning om nyhet-->
+          <p><b>Publicerad: <?php echo get_the_date(); ?></b></p> <!-- Datum för publicering. -->
+          <p><a href="<?php the_permalink(); ?>">Läs mer</a></p>
         </article>
         <?php
        }

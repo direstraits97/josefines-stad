@@ -2,7 +2,7 @@
       <div>
         <h2>Viktig information om webbplatsen</h2>
         <nav id="navsecondary">
-          <?php wp_nav_menu(["theme_location" => "secondary-menu"]); ?> /* Hämtar sidfotsmeny */
+          <?php wp_nav_menu(["theme_location" => "secondary-menu"]); ?> <!-- Hämtar sidfotsmeny -->
         </nav>
       </div>
       <div>
@@ -15,9 +15,9 @@
           Epost:
           <a href="mailto:#">josefinesstad@gmail.com</a>
         </p>
-          <?php if ( is_active_sidebar( 'sidfot-widget' ) ) : ?> /* Kollar om widget är aktiv */
+          <?php if ( is_active_sidebar( 'sidfot-widget' ) ) : ?> <!-- Kollar om widget är aktiv -->
     <aside>
-        <?php dynamic_sidebar( 'sidfot-widget' ); ?> /* Plats för widget */
+        <?php dynamic_sidebar( 'sidfot-widget' ); ?> <!-- Plats för widget -->
     </aside>
 <?php endif; ?>
       </div>

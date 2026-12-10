@@ -1,4 +1,4 @@
-/* Fallback-fil när WP inte hittar någon fil som passar. */
+<!-- Fallback-fil när WP inte hittar någon fil som passar. -->
 <?php get_header(); ?>
 <main>
       <h1 id="mobiletitle">Josefine's Städ AB</h1>

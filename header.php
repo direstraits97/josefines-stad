@@ -12,7 +12,7 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Sniglet:wght@400;800&display=swap"
       rel="stylesheet">
-    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/css/styles.css"> /* Hämtar sökvägen till relevant fil. */
+    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/css/styles.css"> <!-- Hämtar sökvägen till relevant fil. -->
     <title>Josefine's Städ AB</title>
     <?php wp_head(); ?>
     <style>
@@ -40,6 +40,6 @@
         <button id="menuclose" aria-label="Stäng meny" class="hamburger">
               <img src="<?php echo get_template_directory_uri(); ?>/media/close.svg" alt="">
             </button>
-        <?php wp_nav_menu(["theme_location" => "main-menu"]); ?> /* Hämtar registerade meny-alternativ från wp-admin som hamnat i huvudmenyn. */
+        <?php wp_nav_menu(["theme_location" => "main-menu"]); ?> <!-- Hämtar registerade meny-alternativ från wp-admin som hamnat i huvudmenyn. -->
       </nav>
     </header>

@@ -84,10 +84,7 @@ article {
 }
 #news article p {
   padding: 1%;
-  width: 70%;
-  margin-left: auto;
-  margin-right: auto;
-  font-weight: lighter;
+  text-align: center;
 }
 .picturecontainer {
   display: flex;
@@ -376,9 +373,6 @@ footer p {
   #aboutservice article {
     width: 80%;
   }
-  #news article p {
-    width: 80%;
-  }
   .about article p {
     width: 80%;
   }
@@ -464,9 +458,6 @@ footer p {
   #picturetextflex {
     background-color: rgba(128, 128, 128, 0.63);
     border: 2px solid rgb(187, 187, 187);
-  }
-  #news article p {
-    width: 90%;
   }
   #logo {
     width: 140px;
