@@ -14,6 +14,11 @@
         <p>
           Epost:
           <a href="mailto:#">josefinesstad@gmail.com</a>
+          <?php if ( is_active_sidebar( 'sidfot-widget' ) ) : ?>
+    <aside>
+        <?php dynamic_sidebar( 'sidfot-widget' ); ?>
+    </aside>
+<?php endif; ?>
         </p>
       </div>
     </footer>
