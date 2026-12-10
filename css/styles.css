@@ -60,6 +60,14 @@ footer {
 footer a {
   font-family: "Google Sans", sans-serif;
 }
+#navsecondary ul {
+  list-style-type: none;
+  padding-left: 0;
+  line-height: 2.5rem;
+}
+#navsecondary ul li {
+  text-align: center;
+}
 main {
   width: 70%;
   margin-left: auto;
@@ -76,9 +84,7 @@ article {
 }
 #news article p {
   padding: 1%;
-  width: 70%;
-  margin-left: auto;
-  margin-right: auto;
+  text-align: center;
 }
 .picturecontainer {
   display: flex;
@@ -89,6 +95,7 @@ article {
   border-radius: 5px;
   max-width: 600px;
   width: 100%;
+  height: auto;
 }
 .picturecontainerm {
   display: flex;
@@ -99,6 +106,18 @@ article {
   border-radius: 10px;
   max-width: 400px;
   width: 100%;
+  height: auto;
+}
+.picturecontainers {
+  padding: 1%;
+  display: flex;
+  justify-content: center;
+}
+.picturecontainers img {
+  border-radius: 5px;
+  max-width: 250px;
+  width: 100%;
+  height: auto;
 }
 h3 {
   text-align: center;
@@ -110,8 +129,6 @@ h2 {
   position: fixed;
   width: 100vw;
   height: 100vh;
-  background-image: url("<?php echo get_template_directory_uri() ?>/media/lilac.png");
-  background-image: url("<?php echo get_template_directory_uri() ?>/media/lilac.avif");
   top: 0px;
   left: 0px;
   z-index: -5;
@@ -168,6 +185,11 @@ h2 {
   margin-left: auto;
   margin-right: auto;
 }
+#fallback p {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
 #offeredservices {
   border: 2px solid rgb(187, 187, 187);
   padding: 2%;
@@ -176,23 +198,45 @@ h2 {
   margin-left: auto;
   margin-right: auto;
   margin-bottom: 70px;
+  margin-top: 50px;
+}
+#fallback {
+  border: 2px solid rgb(187, 187, 187);
+  padding: 2%;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 70px;
+  margin-top: 50px;
+}
+#pagecontentwithsidebar {
+  width: 70%;
+  border: 2px solid rgb(187, 187, 187);
+  padding: 2%;
+  border-radius: 5px;
+  background-color: rgba(128, 128, 128, 0.63);
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+#pagecontentwithsidebar p {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+#fallback a {
+  display: flex;
+  align-items: center;
 }
 #offeredservices h3 {
   text-align: left;
-}
-form {
-  display: flex;
-  flex-direction: column;
-  padding: 2%;
-  width: 80%;
-  margin-left: auto;
-  margin-right: auto;
 }
 #form {
   border: 2px solid rgb(187, 187, 187);
   border-radius: 5px;
   background-color: rgba(128, 128, 128, 0.63);
   margin-bottom: 70px;
+  padding: 2%;
 }
 textarea {
   height: 60px;
@@ -267,6 +311,23 @@ footer p {
   margin-left: auto;
   margin-right: auto;
 }
+#sidebarlayout {
+  display: flex;
+  width: 80% !important;
+  gap: 20px;
+}
+#sidebar {
+  width: 30%;
+  border: 2px solid rgb(187, 187, 187);
+  border-radius: 5px;
+  background-color: rgba(80, 80, 80, 0.63);
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+#sidebar article {
+  margin: 40px;
+  text-align: center;
+}
 
 @media (max-width: 1024px) {
   #logo {
@@ -280,22 +341,25 @@ footer p {
     transition: right 300ms ease-out;
     width: 100%;
     border-radius: 0;
+    height: 100vh;
   }
   #navmain ul {
-    height: 100vh;
-    width: 100vw;
     flex-direction: column;
     align-items: flex-end;
     margin: 0;
     padding: 0;
+    line-height: 13rem;
   }
   #navmain ul a {
-    margin-right: 3rem;
+    margin-right: 1.5rem;
     font-size: 2rem;
   }
   .hamburger {
     display: block;
-    margin-right: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 90px;
   }
   #menuopen {
     display: block;
@@ -307,9 +371,6 @@ footer p {
     flex-direction: column;
   }
   #aboutservice article {
-    width: 80%;
-  }
-  #news article p {
     width: 80%;
   }
   .about article p {
@@ -337,6 +398,24 @@ footer p {
     width: 80%;
   }
   #ai article p {
+    width: 80%;
+  }
+  #fallback p {
+    width: 80%;
+  }
+  #sidebarlayout {
+    flex-direction: column;
+  }
+  #sidebar {
+    width: 100%;
+    margin-top: 0;
+  }
+  #pagecontentwithsidebar {
+    width: 100%;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+  #pagecontentwithsidebar p {
     width: 80%;
   }
 }
@@ -380,9 +459,6 @@ footer p {
     background-color: rgba(128, 128, 128, 0.63);
     border: 2px solid rgb(187, 187, 187);
   }
-  #news article p {
-    width: 90%;
-  }
   #logo {
     width: 140px;
     height: 140px;
@@ -412,5 +488,14 @@ footer p {
   }
   #ai article p {
     width: 90%;
+  }
+  #fallback p {
+    width: 90%;
+  }
+  #pagecontentwithsidebar p {
+    width: 90%;
+  }
+  #sidebarlayout {
+    width: 95% !important;
   }
 }
