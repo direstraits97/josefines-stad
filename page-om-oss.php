@@ -46,7 +46,7 @@
         <h2>Kontakta oss</h2>
         <div id="form">
           <?php
-          echo do_shortcode('[forminator_form id="110"]'); /* Shortcode som skapats med ett formulär-plugin, formulär modifierat i wp-admin. */
+          echo do_shortcode('[forminator_form id="87"]'); /* Shortcode som skapats med ett formulär-plugin, formulär modifierat i wp-admin. */
           ?>
         </div>
       </section>
